@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>swweety's portfolio</title>
+
+<style>
+
+/* page background */
+body{
+background:#f6f6f6;
+font-family:Arial;
+display:flex;
+justify-content:center;
+}
+
+/* main container */
+.container{
+width:900px;
+}
+
+/* section boxes */
+.box{
+background:white;
+border:2px solid #000;
+border-radius:12px;
+padding:15px;
+margin:15px;
+}
+
+/* title style */
+.title{
+font-size:30px;
+font-weight:bold;
+}
+
+/* buttons */
+.button{
+background:black;
+color:white;
+padding:10px;
+border-radius:20px;
+text-decoration:none;
+display:inline-block;
+margin:5px;
+transition:0.3s;
+}
+
+/* hover effect */
+.button:hover{
+background:#ff8ec9;
+transform:scale(1.05);
+}
+
+/* small info boxes */
+.info{
+border:1px solid black;
+padding:10px;
+margin:5px;
+display:inline-block;
+width:40%;
+}
+
+/* gallery images */
+.gallery img{
+width:120px;
+border-radius:8px;
+margin:5px;
+transition:0.3s;
+}
+
+/* image hover */
+.gallery img:hover{
+transform:scale(1.1);
+}
+
+/* responsive */
+@media (max-width:700px){
+.container{
+width:100%;
+}
+.gallery img{
+width:90px;
+}
+}
+
+</style>
+
+<script>
+
+function funFact(){
+alert("𝄞⨾𓍢ִ໋ me is secretly a unicorn 🦄");
+}
+
+function favorite(){
+alert("Favorite drinks: taro & matcha ཐི✮ཋྀ");
+}
+
+function experience(){
+alert("Experience: I drowned once as a child but survived heh.");
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- top header -->
+<div class="box">
+
+<div class="title">𝄞⨾𓍢ִ໋ sweety !!</div>
+
+<p>or 100% unicorn haha</p>
+
+<p>
+13 • 5'3 • she/her ₊🪼
+</p>
+
+<a class="button" onclick="funFact()">click me . . .</a>
+
+</div>
+
+<!-- likes / dislikes -->
+<div class="box">
+
+<div class="info">
+
+<b>𝄞⨾𓍢ִ໋ i like !!</b>
+
+<p>food</p>
+<p>friends</p>
+<p>being alone</p>
+<p>more food</p>
+
+</div>
+
+<div class="info">
+
+<b>𓍢ִ໋ i DON'T like !!</b>
+
+<p>rude people</p>
+<p>problematic people</p>
+<p>people who are bitches</p>
+
+</div>
+
+</div>
+
+<!-- about -->
+<div class="box">
+
+<h2>INTERACTION INFO . . .</h2>
+
+<p>
+I like food, matcha, taro, dogs, and cats.
+I enjoy sleeping, eating, maths, and coding.
+</p>
+
+<p>
+Fun facts:
+</p>
+
+<p>• I am secretly a unicorn</p>
+<p>• I love taro and matcha</p>
+
+</div>
+
+<!-- skills -->
+<div class="box">
+
+<h2>Skills gallery</h2>
+
+<div class="gallery">
+
+<a class='link' href="https://en.wikipedia.org/wiki/Pancake"><div class="gallery"><img src="https://i.pinimg.com/736x/1b/40/53/1b40530cc6c6de474bab5b0dabeed17e.jpg"></div></a>
+<a class='link' href="https://en.wikipedia.org/wiki/Nyan_Cat"><div class="gallery"><img src="https://i.pinimg.com/736x/13/87/c2/1387c2f552271c5648e521c96e241269.jpg"></div></a>
+<a class='link' href="https://en.wikipedia.org/wiki/Coding"><div class="gallery"><img src="https://i.pinimg.com/736x/ce/49/19/ce49196efcdbcfc363ecfce39cc9f832.jpg"></div></a>
+<a class='link' href="https://en.wikipedia.org/wiki/Hatsune_Miku"><div class="gallery"><img src="https://i.pinimg.com/736x/dd/de/28/ddde286afb6d9b41f86e5b5ecbe2df65.jpg"></div></a>
+
+</div>
+
+</div>
+
+<!-- buttons -->
+<div class="box">
+
+<h2>interactive buttons</h2>
+
+<a class="button" onclick="favorite()">favorite drinks</a>
+
+<a class="button" onclick="experience()">my experience</a>
+
+<a class="button" onclick="funFact()">secret fact shhhh</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
